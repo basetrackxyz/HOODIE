@@ -1,0 +1,22 @@
+# HOODIE Launcher TODO
+
+- [x] Configure dark theme with #00C805 accent in index.css and App.tsx
+- [x] Set up Google Fonts (Inter) in index.html
+- [x] Install recharts dependency
+- [x] Create database schema: tokens, transactions, portfolio_holdings, fees, profiles, activities
+- [x] Build server database helpers (db.ts)
+- [x] Build server router procedures for all features
+- [x] Create sidebar layout component with navigation
+- [x] Create top navbar with wallet connect button
+- [x] Build Landing/Home page with hero, market stats, trending tokens
+- [x] Build Token Launch page with multi-step form
+- [x] Build Token Details page with price chart, buy/sell, stats, transaction history
+- [x] Build Portfolio page with holdings, P&L, sparklines
+- [x] Build Fees Dashboard page with earned fees, history, claimable
+- [x] Build Wallet page with embedded wallet, balance, transactions
+- [x] Create reusable components: StatsCard, TokenCard, PriceChart, Leaderboard, SearchFilter, Skeletons, EmptyStates, Pagination
+- [x] Create mock blockchain service layer (services/blockchain/)
+- [x] Seed realistic mock data into database
+- [x] Add smooth animations with framer-motion
+- [x] Make fully responsive (desktop, tablet, mobile)
+- [x] Write vitest tests for key features
